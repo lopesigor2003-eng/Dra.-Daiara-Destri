@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dra. Daiara Destri | Fisioterapia Pélvica</title>
+    <meta name="description" content="Saúde íntima com leveza e acolhimento. Fisioterapeuta Pélvica em Chapecó-SC. Especialista em dor pélvica, incontinência e pré/pós-parto." />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ais-dev-zmzrnspai3a5lovbqasjkh-331685687111.us-east1.run.app" />
+    <meta property="og:title" content="Dra. Daiara Destri | Fisioterapia Pélvica" />
+    <meta property="og:description" content="Saúde íntima com leveza e acolhimento em Chapecó-SC." />
+    <meta property="og:image" content="https://lh3.googleusercontent.com/a-/ALV-UjXYDZyDLWef-F8QDn9p7idVzeLkKIFVTyMNk5mVIta5zMMzSSk=w65-h65-p-rp-mo-br100" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="https://lh3.googleusercontent.com/a-/ALV-UjXYDZyDLWef-F8QDn9p7idVzeLkKIFVTyMNk5mVIta5zMMzSSk=w65-h65-p-rp-mo-br100" />
+
+    <!-- Fonts & CDNs -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            bg: '#E3DED9',
+                            accent: '#D8CFC8',
+                            text: '#333333',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glass-accent {
+            background: rgba(216, 207, 200, 0.3);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
+    </style>
+</head>
+<body class="bg-brand-bg text-brand-text font-sans antialiased selection:bg-brand-accent selection:text-brand-text">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-50 glass shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/a-/ALV-UjXYDZyDLWef-F8QDn9p7idVzeLkKIFVTyMNk5mVIta5zMMzSSk=w65-h65-p-rp-mo-br100" alt="Logo" class="h-12 w-12 rounded-full border-2 border-brand-accent object-cover">
+                    <span class="font-serif font-bold text-lg tracking-tight hidden sm:block">Dra. Daiara Destri</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-sm font-medium hover:text-brand-accent transition-colors">Início</a>
+                    <a href="#sobre" class="text-sm font-medium hover:text-brand-accent transition-colors">Sobre</a>
+                    <a href="#servicos" class="text-sm font-medium hover:text-brand-accent transition-colors">Serviços</a>
+                    <a href="#galeria" class="text-sm font-medium hover:text-brand-accent transition-colors">Galeria</a>
+                    <a href="#testemunhos" class="text-sm font-medium hover:text-brand-accent transition-colors">Testemunhos</a>
+                    <a href="#contato" class="text-sm font-medium hover:text-brand-accent transition-colors">Contato</a>
+                    <a href="https://wa.me/5549999553974" target="_blank" class="bg-brand-accent text-brand-text px-6 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 shadow-md hover:bg-opacity-90">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i> Agendar Consulta
+                    </a>
+                </div>
+                <button id="mobile-menu-button" class="md:hidden p-2"><i data-lucide="menu"></i></button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass border-t border-brand-accent">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-base font-medium">Início</a>
+                <a href="#sobre" class="block px-3 py-2 text-base font-medium">Sobre</a>
+                <a href="#servicos" class="block px-3 py-2 text-base font-medium">Serviços</a>
+                <a href="#galeria" class="block px-3 py-2 text-base font-medium">Galeria</a>
+                <a href="#testemunhos" class="block px-3 py-2 text-base font-medium">Testemunhos</a>
+                <a href="#contato" class="block px-3 py-2 text-base font-medium">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative min-h-[90vh] flex items-center pt-20 overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAGYUURSgqeQM4siLhf_woc_xqarE-7x0kkbSnDEFZp-KHcw7cQy-aSoHBf1K497TGjCvyjR3MEv30e8doJ9gwwNudX6FnGfKJdAqOo7d8GOamDkkYP73DEg5NEnEcMDu01rSIMPA=w800-h1000-k-no" alt="Hero" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-brand-bg/95 via-brand-bg/60 to-transparent"></div>
+            </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="max-w-2xl animate-fade-in">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="flex text-brand-accent"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                        <span class="text-sm font-medium tracking-wide uppercase opacity-80">5 estrelas (+30 avaliações)</span>
+                    </div>
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-serif font-bold leading-tight mb-6">
+                        Dra. Daiara Destri:<br /><span class="text-brand-accent italic">Saúde Íntima</span> com Leveza e Acolhimento
+                    </h1>
+                    <p class="text-lg md:text-xl text-brand-text/80 mb-10 leading-relaxed font-light">
+                        Fisioterapeuta Pélvica especializada em dor pélvica, incontinência, e cuidado especializado no pré e pós-parto em Chapecó-SC.
+                    </p>
+                    <div class="flex flex-col sm:row gap-4">
+                        <a href="https://wa.me/5549999553974" target="_blank" class="bg-brand-text text-white px-8 py-4 rounded-full text-lg font-semibold flex items-center justify-center gap-3 shadow-xl hover:bg-brand-text/90 transition-all">
+                            <i data-lucide="message-circle" class="w-6 h-6"></i> Agendar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="sobre" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="relative">
+                        <div class="aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl relative z-10">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFcJqzp0NqKAI__e6EEzd7S_xjYMvn63OC5BYxEjs-_1l3h5OJXTNwAk8us82GyZxHRMV_Z_GnEI4syZ0Gly8Tk-ApcYZEGx6lOiAmJj1HXnBVTIITxxLQXeNLmP_wNu26kM83x4Q=w600-h800-k-no" alt="Dra. Daiara" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-brand-accent rounded-3xl -z-0"></div>
+                    </div>
+                    <div>
+                        <h2 class="text-3xl md:text-5xl font-serif font-bold text-brand-text mb-8 italic text-brand-accent underline decoration-brand-accent underline-offset-8">Sobre a Dra. Daiara Destri</h2>
+                        <div class="space-y-6 text-brand-text/80 text-lg leading-relaxed font-light">
+                            <p class="text-xl font-medium text-brand-text">Fisioterapeuta Pélvica | CREFITO 336411-F</p>
+                            <p>Com mais de 30 avaliações 5 estrelas, a Dra. Daiara se dedica a proporcionar saúde íntima com leveza e acolhimento em um espaço seguro e inclusivo para todos os corpos.</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-8">
+                                <div class="flex items-start gap-4"><i data-lucide="users" class="text-brand-accent"></i><div><h3 class="font-bold">Inclusão</h3><p class="text-sm">Espaço seguro para comunidade LGBTQ+ e Pessoas Trans.</p></div></div>
+                                <div class="flex items-start gap-4"><i data-lucide="heart" class="text-brand-accent"></i><div><h3 class="font-bold">Humanização</h3><p class="text-sm">Atendimento focado na sua qualidade de vida.</p></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicos" class="py-24 bg-brand-bg/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl md:text-5xl font-serif font-bold mb-4">Nossos Serviços</h2>
+                <div class="w-24 h-1 bg-brand-accent mx-auto rounded-full mb-16"></div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="p-8 bg-white rounded-3xl shadow-md hover:shadow-xl transition-all">
+                        <div class="w-14 h-14 bg-brand-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6"><i data-lucide="activity" class="text-brand-accent"></i></div>
+                        <h3 class="font-serif font-bold text-xl mb-4">Dor Pélvica</h3>
+                        <p class="text-sm opacity-70">Tratamento de disfunções e dores crônicas.</p>
+                    </div>
+                    <div class="p-8 bg-white rounded-3xl shadow-md hover:shadow-xl transition-all">
+                        <div class="w-14 h-14 bg-brand-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6"><i data-lucide="droplets" class="text-brand-accent"></i></div>
+                        <h3 class="font-serif font-bold text-xl mb-4">Incontinência</h3>
+                        <p class="text-sm opacity-70">Reabilitação do assoalho pélvico.</p>
+                    </div>
+                    <div class="p-8 bg-white rounded-3xl shadow-md hover:shadow-xl transition-all">
+                        <div class="w-14 h-14 bg-brand-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6"><i data-lucide="baby" class="text-brand-accent"></i></div>
+                        <h3 class="font-serif font-bold text-xl mb-4">Maternidade</h3>
+                        <p class="text-sm opacity-70">Cuidado no pré e pós-parto.</p>
+                    </div>
+                    <div class="p-8 bg-brand-accent text-brand-text rounded-3xl shadow-xl transition-all">
+                        <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6"><i data-lucide="gamepad-2" class="text-brand-accent"></i></div>
+                        <h3 class="font-serif font-bold text-xl mb-4">Game Pélvico</h3>
+                        <p class="text-sm font-medium">Biofeedback lúdico para o tratamento.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="galeria" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16"><h2 class="text-3xl md:text-5xl font-serif font-bold mb-4">Galeria e Momentos</h2><div class="w-24 h-1 bg-brand-accent mx-auto rounded-full"></div></div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Photos -->
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold mb-6 italic">Nosso Consultório</h3>
+                        <div class="relative group">
+                            <div id="photo-slider" class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 no-scrollbar">
+                                <div class="flex-shrink-0 w-full snap-center aspect-[3/4] rounded-3xl overflow-hidden bg-black/5">
+                                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFcJqzp0NqKAI__e6EEzd7S_xjYMvn63OC5BYxEjs-_1l3h5OJXTNwAk8us82GyZxHRMV_Z_GnEI4syZ0Gly8Tk-ApcYZEGx6lOiAmJj1HXnBVTIITxxLQXeNLmP_wNu26kM83x4Q=w800-h1000-k-no" class="w-full h-full object-cover">
+                                </div>
+                                <div class="flex-shrink-0 w-full snap-center aspect-[3/4] rounded-3xl overflow-hidden bg-black/5">
+                                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHGtuBdkvT50vG_1VL-oehDH2ZxhFXQfR3e_mts0EXccvTxcYBKEJbYEWD1VSjclBotEZyDLi4d4jQ2VUUVIzZHADS0pF50jnz5voAm4Ld-Xs7_RQNGZlpLlphA1X5uxa8mcoBB=w800-h1000-k-no" class="w-full h-full object-cover">
+                                </div>
+                                <div class="flex-shrink-0 w-full snap-center aspect-[3/4] rounded-3xl overflow-hidden bg-black/5">
+                                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFYoMoN0l7hSjkYATdS9Qzsfgde3ZnuXcJoL10TvPMd4H49dl3lxKXZWx2BTe7XBusXd91sPtIElvuvawzWiQPAEnBVb8kODdqBTNSk3Mx-SZVUm_44bRiFpRHMKGbSdd84SWNA=w800-h1000-k-no" class="w-full h-full object-cover">
+                                </div>
+                            </div>
+                            <button onclick="document.getElementById('photo-slider').scrollBy({left: -400, behavior: 'smooth'})" class="absolute left-2 top-1/2 -translate-y-1/2 glass px-2 py-4 rounded-full flex items-center justify-center shadow-lg"><i data-lucide="chevron-left"></i></button>
+                            <button onclick="document.getElementById('photo-slider').scrollBy({left: 400, behavior: 'smooth'})" class="absolute right-2 top-1/2 -translate-y-1/2 glass px-2 py-4 rounded-full flex items-center justify-center shadow-lg"><i data-lucide="chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <!-- Videos -->
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold mb-6 italic">Momentos Reais</h3>
+                        <div class="relative group">
+                            <div id="video-slider" class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 no-scrollbar">
+                                <div class="flex-shrink-0 w-full snap-center aspect-[9/16] lg:aspect-[3/4] rounded-3xl overflow-hidden bg-black">
+                                    <video controls class="w-full h-full object-cover"><source src="https://lh3.googleusercontent.com/ggs/AF1QipNsP2b1xLPWrtu1-ilZuHzbuu_IuIrxZvQx55TM=m18?cpn=NrAEl9yHF441s451"></video>
+                                </div>
+                                <div class="flex-shrink-0 w-full snap-center aspect-[9/16] lg:aspect-[3/4] rounded-3xl overflow-hidden bg-black">
+                                    <video controls class="w-full h-full object-cover"><source src="https://lh3.googleusercontent.com/ggs/AF1QipOJ1TlKFTqg9QGijlnta0YmkwPT5IssAnme8Dg-=m18?cpn=K5x9yppsHov-1YMI"></video>
+                                </div>
+                                <div class="flex-shrink-0 w-full snap-center aspect-[9/16] lg:aspect-[3/4] rounded-3xl overflow-hidden bg-black">
+                                    <video controls class="w-full h-full object-cover"><source src="https://lh3.googleusercontent.com/ggs/AF1QipO-YG0r-k6HYxmQ8TfTHy_mRo3NgnyAg7e7bCmD=m18?cpn=jFxvZPFYjRJouteH"></video>
+                                </div>
+                            </div>
+                            <button onclick="document.getElementById('video-slider').scrollBy({left: -400, behavior: 'smooth'})" class="absolute left-2 top-1/2 -translate-y-1/2 glass px-2 py-4 rounded-full flex items-center justify-center shadow-lg"><i data-lucide="chevron-left"></i></button>
+                            <button onclick="document.getElementById('video-slider').scrollBy({left: 400, behavior: 'smooth'})" class="absolute right-2 top-1/2 -translate-y-1/2 glass px-2 py-4 rounded-full flex items-center justify-center shadow-lg"><i data-lucide="chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testemunhos" class="py-24 bg-white overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+                <div class="absolute top-0 left-0 opacity-[0.03] scale-[3] text-brand-text"><i data-lucide="quote" class="w-48 h-48"></i></div>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-center mb-16">O Que Nossas Pacientes Dizem</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="glass-accent p-8 rounded-3xl flex flex-col">
+                        <div class="flex text-brand-accent mb-4"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                        <p class="italic font-light mb-8 flex-grow opacity-80">"Excelente profissional! Muito atenciosa, competente e dedicada. Me senti muito segura durante todo o tratamento. Super recomendo!"</p>
+                        <div class="flex items-center gap-4 pt-6 border-t border-brand-accent/20">
+                            <img src="https://lh3.googleusercontent.com/a/ACg8ocL9TijapOo_z85Lja6Qw0fd5-MMLfn72bQBsBysZPfBGkNCnvKY=w32-h32-p-rp-mo-br100" class="w-10 h-10 rounded-full border border-brand-accent/30">
+                            <div><h4 class="font-bold">Andreia Mendonça</h4><p class="text-[10px] uppercase opacity-50">Paciente Verificada</p></div>
+                        </div>
+                    </div>
+                    <div class="glass-accent p-8 rounded-3xl flex flex-col">
+                        <div class="flex text-brand-accent mb-4"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                        <p class="italic font-light mb-8 flex-grow opacity-80">"Daia é um amor de pessoa e excelente profissional! Fiz acompanhamento para fisio pélvica e quero voltar de tempos em tempos só pra ver se continua tudo ok!"</p>
+                        <div class="flex items-center gap-4 pt-6 border-t border-brand-accent/20">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjVSCuXc1bvKeGxJ5S1w65vcRphtrUVFUrSSeD7ISh-jhHGiYOcuSw=w32-h32-p-rp-mo-br100" class="w-10 h-10 rounded-full border border-brand-accent/30">
+                            <div><h4 class="font-bold">Larissa Jenifer</h4><p class="text-[10px] uppercase opacity-50">Paciente Verificada</p></div>
+                        </div>
+                    </div>
+                    <div class="glass-accent p-8 rounded-3xl flex flex-col">
+                        <div class="flex text-brand-accent mb-4"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                        <p class="italic font-light mb-8 flex-grow opacity-80">"Fisioterapeuta maravilhosa, super atenciosa, melhorou 100% minha qualidade de vida, indico de olhos fechados!"</p>
+                        <div class="flex items-center gap-4 pt-6 border-t border-brand-accent/20">
+                            <img src="https://lh3.googleusercontent.com/a/ACg8ocL8Q1eN7dCCWHBar1iY1Tnve6OVsFDfGgsNof_tmS3bRPMo3Q=w32-h32-p-rp-mo-br100" class="w-10 h-10 rounded-full border border-brand-accent/30">
+                            <div><h4 class="font-bold">Gabriela Prado</h4><p class="text-[10px] uppercase opacity-50">Paciente Verificada</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contato" class="py-24 bg-brand-bg/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                    <div>
+                        <h2 class="text-3xl md:text-5xl font-serif font-bold mb-8 italic">Agende Sua Consulta</h2>
+                        <div class="space-y-6 mb-12">
+                            <div class="flex gap-4 p-4 glass rounded-2xl"><i data-lucide="map-pin" class="text-brand-accent"></i><p>R. Jorge Lacerda, 502 - Centro, Chapecó - SC</p></div>
+                            <div class="flex gap-4 p-4 glass rounded-2xl"><i data-lucide="clock" class="text-brand-accent"></i><p>Seg a Sext: 08:00 às 20:00</p></div>
+                            <div class="flex gap-4 p-6 glass-accent rounded-2xl items-center"><i data-lucide="phone" size="32" class="text-brand-accent"></i><div><p class="text-xs font-bold opacity-40 uppercase">WhatsApp</p><a href="tel:049999553974" class="text-2xl font-bold">049999553974</a></div></div>
+                        </div>
+                        <div class="flex gap-4"><a href="https://www.instagram.com/daiaradestri/" class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md hover:text-brand-accent transition-all"><i data-lucide="instagram"></i></a><a href="#" class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md hover:text-brand-accent transition-all"><i data-lucide="linkedin"></i></a></div>
+                    </div>
+                    <div class="h-[450px] lg:h-[600px] rounded-3xl overflow-hidden shadow-2xl relative">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3550.082729930703!2d-52.6200236!3d-27.1064286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94e4b5e27a6962fd%3A0xe165c0839e145f!2sDra.%20Daiara%20Destri%20-%20Fisioterapia%20P%C3%A9lvica!5e0!3m2!1spt-BR!2sbr!4v1714311323000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-text text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-12 border-b border-white/10 pb-12 mb-12">
+            <div class="flex items-center gap-3"><img src="https://lh3.googleusercontent.com/a-/ALV-UjXYDZyDLWef-F8QDn9p7idVzeLkKIFVTyMNk5mVIta5zMMzSSk=w65-h65-p-rp-mo-br100" class="w-12 h-12 rounded-full border border-white/20"><span class="font-serif font-bold text-xl">Dra. Daiara Destri</span></div>
+            <div class="flex gap-8 text-sm opacity-60"><a href="#home">Início</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#testemunhos">Testemunhos</a></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center opacity-30 text-[10px] uppercase font-bold tracking-widest">
+            <p>© 2026 Dra. Daiara Destri. Todos os direitos reservados.</p>
+            <p>CREFITO 336411-F</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Simple Intersection Observer for Fade-Ins
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                    entry.target.style.opacity = '1';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
